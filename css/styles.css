@@ -1,4 +1,4 @@
-/* Amber Reddy — Portfolio Styles */
+/* Amber Reddy - Portfolio Styles */
 
 :root {
   --color-bg: #faf9f7;
@@ -233,7 +233,7 @@ main {
   max-width: 36rem;
 }
 
-/* Project listing — timeline, badges, filters */
+/* Project listing - timeline, badges, filters */
 
 .filter-panel {
   display: flex;
@@ -434,7 +434,7 @@ main {
   line-height: 1.55;
 }
 
-/* Featured work — home page */
+/* Featured work - home page */
 
 .featured {
   padding: 3.5rem 0 4rem;
