@@ -4,7 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <base href="/amber-reddy-portfolio/">
-  <meta name="description" content="Paid Add-ons Launch — Amber Reddy">
+  <script>
+    if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+      document.querySelector('base').href = '/';
+    }
+  </script>
+  <meta name="description" content="Paid Add-ons Launch - Amber Reddy">
   <title>Paid Add-ons Launch | Amber Reddy</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>

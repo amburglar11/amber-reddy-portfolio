@@ -4,6 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <base href="/amber-reddy-portfolio/">
+  <script>
+    if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+      document.querySelector('base').href = '/';
+    }
+  </script>
   <meta name="description" content="Previous work and project highlights from Amber Reddy.">
   <title>Previous Work | Amber Reddy</title>
   <link rel="stylesheet" href="css/styles.css">
@@ -24,20 +29,10 @@
     <div class="container">
       <header class="page-header">
         <h1>Previous Work</h1>
-        <p>A chronological look at projects I'm proud of.</p>
+        <p>A chronological look at programs and projects I am proud of.</p>
       </header>
 
       <div class="filter-panel" aria-label="Filter projects">
-        <div class="filter-group">
-          <span class="filter-label">Program &amp; project type</span>
-          <div class="filter-options" role="group" aria-label="Program and project type">
-            <button class="filter-btn active" data-filter-type="category" data-filter="all" type="button">All types</button>
-            <button class="filter-btn" data-filter-type="category" data-filter="tooling" type="button">Tooling</button>
-            <button class="filter-btn" data-filter-type="category" data-filter="delivery" type="button">Product delivery</button>
-            <button class="filter-btn" data-filter-type="category" data-filter="process" type="button">Process</button>
-            <button class="filter-btn" data-filter-type="category" data-filter="enterprise" type="button">Enterprise IT</button>
-          </div>
-        </div>
         <div class="filter-group">
           <span class="filter-label">Company</span>
           <div class="filter-options" role="group" aria-label="Company">
@@ -51,6 +46,15 @@
       </div>
 
       <div class="timeline">
+        <article class="timeline-item" data-company="hashicorp" data-category="process">
+          <div class="timeline-marker"><span class="timeline-date">2026 Q2</span></div>
+          <div class="project-card">
+            <p class="impact">Preserved 10 years of customer intelligence</p>
+            <h3><a href="projects/customer-knowledge-migration.html">Customer Knowledge Migration Program</a></h3>
+            <p class="summary">Led an AI assisted synthesis of customer insights across Google Customer Drive, Gainsight, Salesforce.</p>
+          </div>
+        </article>
+
         <article class="timeline-item" data-company="hashicorp" data-category="delivery">
           <div class="timeline-marker"><span class="timeline-date">2025 Q1</span></div>
           <div class="project-card">
