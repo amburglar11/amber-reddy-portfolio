@@ -361,11 +361,6 @@ main {
   border-radius: 999px;
 }
 
-.badge-category {
-  background: var(--color-accent);
-  color: #fff;
-}
-
 .badge-company {
   background: var(--color-tag-bg);
   color: var(--color-accent);
